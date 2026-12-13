@@ -1,0 +1,130 @@
+{
+    "database": "tp1_reservas",
+    "Usuario_Alojamiento": [
+        {
+            "idUsuario": 1,
+            "CUIT": 20301234567,
+            "nroDni": 30123456,
+            "tipoDni": "DNI",
+            "nombre": "Marta",
+            "apellido": "Gomez",
+            "correoElectronico": "marta@mail.com",
+            "direccion": "Belgrano 100",
+            "fechaNacimiento": "1980-05-10"
+        }
+    ],
+    "Usuario_cliente": [
+        {
+            "idUsuario": 1,
+            "nroDni": 35111222,
+            "tipoDni": "DNI",
+            "nombre": "Ana",
+            "apellido": "Lopez",
+            "correoElectronico": "ana@mail.com",
+            "direccion": "Sarmiento 20",
+            "fechaNacimiento": "1995-03-02"
+        },
+        {
+            "idUsuario": 2,
+            "nroDni": 36222333,
+            "tipoDni": "DNI",
+            "nombre": "Luis",
+            "apellido": "Perez",
+            "correoElectronico": "luis@mail.com",
+            "direccion": "Roca 310",
+            "fechaNacimiento": "1992-07-21"
+        },
+        {
+            "idUsuario": 3,
+            "nroDni": 37333444,
+            "tipoDni": "DNI",
+            "nombre": "Sofia",
+            "apellido": "Diaz",
+            "correoElectronico": "sofia@mail.com",
+            "direccion": "Moreno 55",
+            "fechaNacimiento": "1998-11-30"
+        }
+    ],
+    "Alojamiento": [
+        {
+            "idAlojamiento": 1,
+            "nombre": "Cabana Lago",
+            "descripcionA": "SIN DESCRIPCION",
+            "imagenes": null,
+            "calle": "Mitre",
+            "numero": 123,
+            "pais": "Argentina",
+            "ciudad": "Neuquen",
+            "cantCamas": 2,
+            "idUsuario": 1
+        },
+        {
+            "idAlojamiento": 2,
+            "nombre": "Depto Centro",
+            "descripcionA": "SIN DESCRIPCION",
+            "imagenes": null,
+            "calle": "Alberdi",
+            "numero": 45,
+            "pais": "Argentina",
+            "ciudad": "Neuquen",
+            "cantCamas": 1,
+            "idUsuario": 1
+        }
+    ],
+    "Particular": [
+        {
+            "idAlojamiento": 1,
+            "tipoParticular": "Cabana",
+            "aptoMascotas": true,
+            "cantBanios": 1,
+            "capacidad": 4,
+            "precioPorNoche": 50000
+        },
+        {
+            "idAlojamiento": 2,
+            "tipoParticular": "Departamento",
+            "aptoMascotas": false,
+            "cantBanios": 1,
+            "capacidad": 2,
+            "precioPorNoche": 35000
+        }
+    ],
+    "Reserva": [
+        {
+            "idReserva": 1,
+            "fechaInicio": "2027-01-10",
+            "fechaFin": "2027-01-15",
+            "cantPersonas": 2,
+            "precioTotal": 250000,
+            "idUsuarioCliente": 1,
+            "idMensajeria": null
+        },
+        {
+            "idReserva": 2,
+            "fechaInicio": "2027-02-01",
+            "fechaFin": "2027-02-03",
+            "cantPersonas": 2,
+            "precioTotal": 70000,
+            "idUsuarioCliente": 2,
+            "idMensajeria": null
+        }
+    ],
+    "Reserva_Particular": [
+        {
+            "idReserva": 1,
+            "idAlojamiento": 1
+        },
+        {
+            "idReserva": 2,
+            "idAlojamiento": 2
+        }
+    ],
+    "Pago": [
+        {
+            "idPago": 1,
+            "senaPagada": true,
+            "totalPagado": 100000.0,
+            "idReserva": 1
+        }
+    ]
+}

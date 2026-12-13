@@ -1,0 +1,28 @@
+# OceanBase 4.4.2.0 en Podman - un solo nodo, solo para pruebas
+
+services:
+  oceanbase:
+    image: docker.io/oceanbase/oceanbase-ce:4.4.2.0-100000032026021017
+    container_name: oceanbase-ce
+    ports:
+      - "2881:2881"
+    environment:
+      MODE: mini
+      EXIT_WHILE_ERROR: "false"
+      OB_CLUSTER_NAME: obcluster
+      OB_DATAFILE_SIZE: ${OB_DATAFILE_SIZE:-5G}
+      OB_LOG_DISK_SIZE: ${OB_LOG_DISK_SIZE:-5G}
+      OB_TENANT_NAME: prueba
+      OB_TENANT_MEMORY_SIZE: 2G
+      OB_TENANT_LOG_DISK_SIZE: 2G
+      OB_TENANT_MINI_CPU: "2"
+    networks:
+      obnet:
+        ipv4_address: 10.89.0.10
+
+networks:
+  obnet:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 10.89.0.0/24
