@@ -4,7 +4,7 @@ Versión: 4.2.2.0 (imagen oceanbase-ce:4.4.2.0-100000032026021017)
 
 Sitio oficial: https://github.com/oceanbase/oceanbase
 
-Documentación: https://en.oceanbase.com/
+Documentación: https://docs.oceanbase.com/
 
 Licencia verificada: Mulan PSL v2 (Mulan Permissive Software License, versión 2), una licencia de código abierto permisiva. Verificacion: https://github.com/oceanbase/oceanbase/blob/master/LICENSE
 
