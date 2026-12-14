@@ -15,5 +15,7 @@ Operación mínima: conexión al tenant del sistema y consulta de la versión de
 sudo podman exec -it oceanbase-ce obclient -h127.0.0.1 -P2881 -uroot@sys
 SELECT version();
 
+captura de funcionamiento:
+![Motor funcionando](operacion_minima.png)
 
 Caso de uso: se modelará el dominio de reservas de alojamientos desarrollado en los trabajos anteriores (tp1_reservas): clientes, alojamientos, reservas y pagos. Sobre él se probarán operaciones de lectura, actualización y eliminación, entre otras, restricciones de integridad referencial, un trigger y el comportamiento de los niveles de aislamiento ante transacciones concurrentes. 
